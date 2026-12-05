@@ -1,0 +1,19 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "tw-invest-agent"
+version = "0.1.0"
+description = "Taiwan equity research agents and auditable portfolio records"
+requires-python = ">=3.11"
+dependencies = []
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.setuptools.package-data]
+tw_invest = ["web/*.html", "web/*.css", "web/*.js"]
+
+[project.scripts]
+tw-invest = "tw_invest.cli:main"

@@ -1,0 +1,14 @@
+services:
+  tw-invest-agent:
+    build: .
+    restart: unless-stopped
+    ports:
+      - "127.0.0.1:8765:8765"
+    environment:
+      TW_INVEST_API_TOKEN: ${TW_INVEST_API_TOKEN:?Set a private random access token}
+    volumes:
+      - investing-data:/data
+      # 接入既有行情時，掛載一致的 SQLite 快照為唯讀：
+      # - /absolute/path/panshi-snapshot.db:/market/panshi-market.db:ro
+volumes:
+  investing-data:
