@@ -1,0 +1,21 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="color-scheme" content="light"><title>投資協作台 · Research & Portfolio</title>
+  <link rel="stylesheet" href="/style.css"><script src="/app.js" defer></script>
+</head>
+<body>
+  <header class="topbar"><a class="brand" href="/"><span class="brand-mark">研</span><span>投資協作台<small>RESEARCH & PORTFOLIO</small></span></a><span class="badge">研究提案・帳務追蹤</span></header>
+  <main>
+    <section class="heading"><div><p class="eyebrow">YOUR INVESTMENT WORKSPACE</p><h1>讓每個決策，都能回頭驗證。</h1><p class="intro">研究、反證、組合決策，共用一份可核對的紀錄。</p></div><div class="actions"><button id="refresh">重新整理</button><button id="export" class="secondary">下載畫面資料</button></div></section>
+    <section id="access" class="access" hidden><label for="token">私人存取碼</label><input id="token" type="password" autocomplete="off" placeholder="輸入此服務的存取碼"><button id="connect">開啟帳戶</button><span>只在這個分頁使用</span></section>
+    <p id="notice" class="notice" role="status">正在讀取帳本…</p>
+    <section class="overview"><div class="overview-head"><div><p class="eyebrow light">PORTFOLIO OVERVIEW</p><h2 id="account-title">尚未建立帳戶</h2><p id="valuation-time">建立帳本後，這裡會顯示實際紀錄。</p></div><select id="account-select" aria-label="選擇帳戶"></select></div><div class="metrics"><div><span>帳戶淨值</span><strong id="nav">—</strong><small>TWD · 現金、持倉與應收</small></div><div><span>已記錄成本後報酬</span><strong id="return">—</strong><small>時間加權 · 排除入出金</small></div><div><span>可用現金</span><strong id="cash">—</strong><small id="account-mode">尚無資金紀錄</small></div><div><span>已記錄成本</span><strong id="cost">—</strong><small>交易費稅 + 系統成本</small></div></div></section>
+    <p id="account-warning" class="fineprint" role="status"></p><p class="fineprint">模型、資料費用須記入帳本才會扣除；尚未登錄的成本不包含在報酬內。</p>
+    <section class="two-col"><article class="card"><div class="card-title"><div><p class="eyebrow">HOLDINGS</p><h2>目前持倉</h2></div><span id="holdings-count" class="pill">0 檔</span></div><div class="table-wrap"><table><thead><tr><th>標的</th><th>股數</th><th>估值價格</th><th>市值</th></tr></thead><tbody id="holdings"></tbody></table></div><p id="holdings-empty" class="empty">尚無持倉。模擬與券商手動成交會分開記帳。</p></article><article class="card"><div class="card-title"><div><p class="eyebrow">COMPARISON</p><h2>看見協作的增量價值</h2></div></div><div id="comparisons"></div><p class="fineprint">比較前需對齊期間、資金規則與風險。散戶配置代理須先固定規則，代理績效不代表全台散戶平均。</p></article></section>
+    <section class="card proposal-section"><div class="card-title"><div><p class="eyebrow">DECISION JOURNAL</p><h2>最近的研究提案</h2></div><span class="pill">提案不等於成交</span></div><div id="proposals"></div><p id="proposals-empty" class="empty">尚未產生提案。接入行情快照與模型後，研究理由、反證和目標配置會記錄在這裡。</p></section>
+    <section class="workflow"><div><b>01</b><span>行情快照<small>保留來源與截止時間</small></span></div><div><b>02</b><span>研究與反證<small>各自分析，再核對證據</small></span></div><div><b>03</b><span>組合提案<small>一位主責統一決策</small></span></div><div><b>04</b><span>成交後記帳<small>模擬或手動匯入外部成交</small></span></div></section>
+    <footer><span>資金留在券商帳戶；此介面不提供轉帳或送單。</span><span id="version">v0.1.0</span></footer>
+  </main>
+</body></html>

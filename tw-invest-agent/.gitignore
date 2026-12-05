@@ -1,0 +1,14 @@
+data/
+runtime/
+*.sqlite*
+*.db
+*.db-*
+*.csv
+.env
+.venv/
+__pycache__/
+*.pyc
+*.egg-info/
+build/
+dist/
+screenshots/
